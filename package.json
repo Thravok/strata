@@ -1,0 +1,17 @@
+{
+  "name": "strata",
+  "version": "1.0.0",
+  "description": "Pixel-perfect, HiDPI-sharp pattern wallpapers generated for your exact device",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  }
+}

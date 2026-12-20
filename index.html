@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0d0e14" />
+    <meta name="description" content="Strata makes pixel-exact, HiDPI-sharp pattern wallpapers sized for your exact phone, tablet or computer." />
+    <title>Strata · Pixel-perfect pattern wallpapers</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Strata home">
+        <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M4 22c5-6 9-1 13-6s7-4 11-2M4 16c4-5 8-2 11-6s7-4 13-1M4 28c6-4 10 0 14-4s7-3 10-2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+        </svg>
+        <span>Strata</span>
+      </a>
+      <ol id="stepper" class="stepper" aria-label="Progress"></ol>
+    </header>
+
+    <main class="app" id="app">
+      <section class="preview-pane" id="previewPane" aria-label="Preview">
+        <div class="frame-stage" id="frameStage">
+          <div class="frame" id="frame">
+            <canvas id="preview"></canvas>
+          </div>
+        </div>
+        <div class="preview-meta">
+          <span id="previewLabel"></span>
+          <span id="status" class="status" aria-live="polite"></span>
+        </div>
+      </section>
+
+      <section class="step-pane">
+        <div class="step" id="step" tabindex="-1"></div>
+        <nav class="actionbar" id="actionbar">
+          <button id="back" class="secondary" type="button">Back</button>
+          <span id="actionHint" class="action-hint"></span>
+          <button id="next" class="primary" type="button">Next</button>
+        </nav>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
